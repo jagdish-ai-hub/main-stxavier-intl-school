@@ -2,13 +2,45 @@ import React from 'react';
 import { motion } from 'motion/react';
 import SEO from '../components/SEO';
 
+const franchiseFaqs = [
+  { q: 'What is the tenure of the franchise agreement?', a: 'The standard franchise agreement tenure ranges between 10–15 years, with renewal options based on performance and mutual agreement.' },
+  { q: 'Is previous experience in education required?', a: 'No, prior experience in education is not mandatory. However, a commitment to quality education and active involvement in operations is important. We provide complete training and guidance.' },
+  { q: 'How long does it take to reach break-even?', a: 'Most campuses stabilize within 3–4 years, depending on location, infrastructure readiness, and student admissions growth.' },
+  { q: 'What is the minimum investment required?', a: 'Investment depends on the selected model (Pre-School, Primary, or K–12) and land availability. Our team provides a customized investment plan after evaluation.' },
+  { q: 'Do I need to own land to start?', a: 'Land ownership is preferred, but leased property may also be considered if it meets infrastructure and compliance requirements.' },
+  { q: 'Can I start with a small setup and expand later?', a: 'Yes. You can begin with Pre-School or Primary classes and expand gradually each year as admissions grow.' },
+  { q: 'What support will I receive from the head office?', a: 'You will receive support in: Infrastructure planning, Curriculum and academic framework, Teacher training, Marketing and admissions, ERP implementation, Compliance guidance, and Ongoing operational monitoring.' },
+  { q: 'Will you help in teacher recruitment?', a: 'Yes. We provide recruitment guidelines, interview frameworks, and teacher training support.' },
+  { q: 'Do you assist in getting CBSE affiliation?', a: 'We guide you through the compliance and documentation process as per regulatory norms.' },
+  { q: 'How are admissions supported?', a: 'We provide: Marketing strategy guidance, Admission counseling training, Branding materials, and Digital lead generation support.' },
+  { q: 'What are the royalty or recurring fees?', a: 'Royalty structure varies by model and is discussed during the franchise consultation process.' },
+  { q: 'Is this suitable for village or semi-urban areas?', a: 'Yes. Our scalable model is designed to work effectively in rural, semi-urban, and developing town locations.' },
+  { q: 'What makes your model different from other school franchises?', a: 'We focus on: Structured teacher training, Centralized academic planning, Long-term partnership, and Practical and scalable growth.' },
+  { q: 'Will I receive ongoing monitoring and support?', a: 'Yes. Our team conducts regular academic reviews, quality checks, and operational guidance sessions.' },
+  { q: 'How do I apply for the franchise?', a: 'Simply fill out the inquiry form or contact us via phone or WhatsApp. Our expansion team will guide you through the next steps.' },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: franchiseFaqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.a,
+    },
+  })),
+};
+
 const Models: React.FC = () => {
   return (
     <>
       <SEO 
-          title="School Franchise Models & Investment Costs" 
-          description="Explore our flexible school franchise models: Pre-School, K-12 Campus, and Global School. Investment options ranging from ₹15 Lakhs to ₹10 Cr+."
-          keywords="School Franchise Cost, Pre-School Franchise, K-12 School Franchise Investment, Start a School Cost"
+          title="Franchise Models & Investment" 
+          description="Compare Pre-School and K-12 school franchise models: space requirements, investment ranges from ₹15 Lakhs, launch roadmap, and FAQs for prospective partners."
+          keywords="School Franchise Cost, Pre-School Franchise, K-12 School Franchise Investment, Start a School Cost, CBSE Franchise Investment"
+          jsonLd={faqJsonLd}
       />
       <header className="bg-slate-900 py-24 relative overflow-hidden">
         <div className="absolute inset-0 opacity-20">
@@ -69,7 +101,7 @@ const Models: React.FC = () => {
                 </div>
                 <div className="p-8 flex-grow space-y-6">
                      {[
-                        { label: 'Space Requirement', val: '2 - 5 Acres' },
+                        { label: 'Space Requirement', val: '20000+ sq. Ft' },
                         { label: 'Investment Range', val: '₹50 Lakhs and above ' },
                         { label: 'Staff Strength', val: '30-70 staff+members' }
                     ].map((row, i) => (
@@ -156,23 +188,7 @@ const Models: React.FC = () => {
             <p className="text-3xl font-extrabold text-slate-900">Everything You Need to Know</p>
         </div>
         <div className="space-y-4">
-            {[
-                { q: 'What is the tenure of the franchise agreement?', a: 'The standard franchise agreement tenure ranges between 10–15 years, with renewal options based on performance and mutual agreement.' },
-                { q: 'Is previous experience in education required?', a: 'No, prior experience in education is not mandatory. However, a commitment to quality education and active involvement in operations is important. We provide complete training and guidance.' },
-                { q: 'How long does it take to reach break-even?', a: 'Most campuses stabilize within 3–4 years, depending on location, infrastructure readiness, and student admissions growth.' },
-                { q: 'What is the minimum investment required?', a: 'Investment depends on the selected model (Pre-School, Primary, or K–12) and land availability. Our team provides a customized investment plan after evaluation.' },
-                { q: 'Do I need to own land to start?', a: 'Land ownership is preferred, but leased property may also be considered if it meets infrastructure and compliance requirements.' },
-                { q: 'Can I start with a small setup and expand later?', a: 'Yes. You can begin with Pre-School or Primary classes and expand gradually each year as admissions grow.' },
-                { q: 'What support will I receive from the head office?', a: 'You will receive support in: Infrastructure planning, Curriculum and academic framework, Teacher training, Marketing and admissions, ERP implementation, Compliance guidance, and Ongoing operational monitoring.' },
-                { q: 'Will you help in teacher recruitment?', a: 'Yes. We provide recruitment guidelines, interview frameworks, and teacher training support.' },
-                { q: 'Do you assist in getting CBSE affiliation?', a: 'We guide you through the compliance and documentation process as per regulatory norms.' },
-                { q: 'How are admissions supported?', a: 'We provide: Marketing strategy guidance, Admission counseling training, Branding materials, and Digital lead generation support.' },
-                { q: 'What are the royalty or recurring fees?', a: 'Royalty structure varies by model and is discussed during the franchise consultation process.' },
-                { q: 'Is this suitable for village or semi-urban areas?', a: 'Yes. Our scalable model is designed to work effectively in rural, semi-urban, and developing town locations.' },
-                { q: 'What makes your model different from other school franchises?', a: 'We focus on: Structured teacher training, Centralized academic planning, Long-term partnership, and Practical and scalable growth.' },
-                { q: 'Will I receive ongoing monitoring and support?', a: 'Yes. Our team conducts regular academic reviews, quality checks, and operational guidance sessions.' },
-                { q: 'How do I apply for the franchise?', a: 'Simply fill out the inquiry form or contact us via phone or WhatsApp. Our expansion team will guide you through the next steps.' }
-            ].map((faq, i) => (
+            {franchiseFaqs.map((faq, i) => (
                 <div key={i} className="bg-white rounded-2xl border border-slate-200 overflow-hidden group">
                     <button className="w-full p-6 text-left flex justify-between items-center focus:outline-none">
                         <span className="font-bold text-slate-800">{faq.q}</span>

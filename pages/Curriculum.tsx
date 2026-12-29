@@ -7,9 +7,9 @@ const Curriculum: React.FC = () => {
   return (
     <div className="font-lexend text-slate-800">
         <SEO 
-            title="World-Class School Curriculum | CBSE & Future-Ready Tech" 
-            description="Our integrated curriculum blends CBSE standards with advanced Computer Science and AI education. Featuring STEM labs, robotics, and holistic development."
-            keywords="School Curriculum, CBSE Curriculum, AI Education, STEM Education, Robotics in Schools"
+            title="CBSE & AI Curriculum" 
+            description="Discover our CBSE-aligned curriculum blending STEM labs, robotics, AI education, sports, and holistic growth for future-ready St. Xavier campus partners."
+            keywords="School Curriculum, CBSE Curriculum, AI Education, STEM Education, Robotics in Schools, St Xavier Curriculum"
         />
         {/* Header */}
         <header className="relative py-20 overflow-hidden bg-slate-50">

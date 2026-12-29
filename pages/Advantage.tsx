@@ -20,9 +20,9 @@ const Advantage: React.FC = () => {
   return (
     <div className="bg-slate-50">
       <SEO 
-        title="The St. Xavier Advantage | School Franchise Support" 
-        description="Discover the operational, marketing, and training support provided by St. Xavier International. High ROI school franchise model with complete handholding."
-        keywords="School Operations Support, Franchise ROI, Education Business Model, Teacher Training"
+        title="Franchise Advantage & Support" 
+        description="Explore operational, marketing, and teacher training support at St. Xavier International. Build a steady, scalable school franchise business across India."
+        keywords="School Operations Support, School Franchise Support, Education Business Model, Teacher Training, St Xavier Advantage"
       />
       {/* Hero */}
       <section className="relative py-20 bg-navy overflow-hidden">

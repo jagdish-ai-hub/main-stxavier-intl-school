@@ -49,10 +49,19 @@ const Footer: React.FC = () => {
           </div>
         </div>
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-xs font-bold uppercase tracking-[0.2em]">
-          <p>© 2026 St. Xavier International. All Rights Reserved.</p>
-          <div className="flex gap-8">
-      
-          </div>
+          <p>© 2027 St. Xavier International. All Rights Reserved.</p>
+          <p className="text-center md:text-right normal-case tracking-normal font-medium text-slate-400">
+            Powered by{' '}
+            <a
+              href="https://educatesync.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold font-semibold hover:underline transition-colors"
+            >
+              EducateSync
+            </a>{' '}
+            — Advanced School ERP
+          </p>
         </div>
       </div>
     </footer>

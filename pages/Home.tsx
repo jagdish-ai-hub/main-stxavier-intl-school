@@ -184,9 +184,9 @@ const Home: React.FC = () => {
   return (
     <>
       <SEO 
-        title="Best School Franchise Opportunity in India" 
-        description="Partner with St. Xavier International. The most profitable school franchise opportunity in India offering world-class CBSE curriculum and complete operational support."
-        keywords="School Franchise, St Xavier International, Education Business, Start a School, Best School Franchise India"
+        title="School Franchise in India" 
+        description="Partner with St. Xavier International School. Launch a CBSE-aligned Pre-School or K-12 franchise in India with ERP, training, and full operational support."
+        keywords="School Franchise India, St Xavier International, CBSE School Franchise, Education Business, Start a School, Pre-School Franchise, K-12 Franchise"
       />
       {/* Hero Section */}
       <header className="relative h-[85vh] flex items-center overflow-hidden">
@@ -203,7 +203,7 @@ const Home: React.FC = () => {
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-bold uppercase tracking-widest mb-6">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              Global Expansion 2026
+              Global Expansion 2027
             </div>
             <motion.h1 
               initial={{ opacity: 0, y: 30 }}
@@ -297,6 +297,22 @@ const Home: React.FC = () => {
                 </div>
               ))}
             </div>
+
+            {activeModal === 0 && (
+              <div className="mt-6 pt-5 border-t border-slate-100 text-center">
+                <p className="text-xs text-slate-500 font-medium">
+                  Powered by advanced school ERP from{' '}
+                  <a
+                    href="https://educatesync.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary font-bold hover:underline"
+                  >
+                    EducateSync
+                  </a>
+                </p>
+              </div>
+            )}
           </div>
         </div>
       )}
@@ -406,7 +422,7 @@ const Home: React.FC = () => {
           <div className="md:col-span-2 md:row-span-5 relative group overflow-hidden rounded-2xl h-64 md:h-full">
             <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="St Xavier Main Campus Delhi NCR" src="https://lh3.googleusercontent.com/d/1rHC3vg6sM3NrOQiOhXwraq7Y9JLMdWqn" referrerPolicy="no-referrer" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent flex items-end p-8">
-              <p className="text-white font-bold">Main Campus, Delhi NCR</p>
+              <p className="text-white font-bold"></p>
             </div>
           </div>
           <div className="md:row-span-3 relative group overflow-hidden rounded-2xl h-64 md:h-full">
@@ -418,7 +434,7 @@ const Home: React.FC = () => {
           <div className="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-2xl h-64 md:h-full">
             <img className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Advanced Science Labs in School" src="https://lh3.googleusercontent.com/d/1l9Uj3jTA89uBPWUqPezWM1tnj_vzAIuV" referrerPolicy="no-referrer" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent flex items-end p-8">
-              <p className="text-white font-bold">Main Campus, Delhi NCR</p>
+              <p className="text-white font-bold"></p>
             </div>
           </div>
         </div>

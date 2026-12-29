@@ -26,9 +26,9 @@ const Gallery: React.FC = () => {
   return (
     <div className="bg-slate-50 min-h-screen pt-24 pb-24 relative overflow-hidden">
       <SEO 
-        title="Gallery | St. Xavier International School" 
-        description="Explore the vibrant life at St. Xavier International School through our photo gallery. Glimpses of our campus, events, and student activities."
-        keywords="School Gallery, St Xavier Photos, Campus Life, School Events"
+        title="Campus Photo Gallery" 
+        description="Browse photos of St. Xavier International School campuses, classrooms, student events, and activities across our growing network of schools in India."
+        keywords="School Gallery, St Xavier Photos, Campus Life, School Events, International School Campus India"
       />
       
       {/* Background Pattern */}
@@ -61,7 +61,9 @@ const Gallery: React.FC = () => {
                   <div className="rounded-2xl overflow-hidden">
                     <img 
                       src={src} 
-                      alt={`Gallery image ${index + 1}`} 
+                      alt={`St. Xavier International School campus and student activity photo ${index + 1}`} 
+                      loading={index < 2 ? 'eager' : 'lazy'}
+                      decoding="async"
                       className="w-full h-auto object-cover transition-transform duration-1000 group-hover:scale-110"
                       referrerPolicy="no-referrer"
                     />
